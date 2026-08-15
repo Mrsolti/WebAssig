@@ -1,0 +1,14 @@
+/*
+  dynamic-theme.css — dark theme overrides and variables
+  Team: Ishan Pahari, Sabin Adhikari, Samyog Tulachan
+*/
+body.dark{
+  --bg:#031026;
+  --text:#dbeeff;
+  --card:#08203a;
+  --muted:#9bb7cf;
+  --accent:#39b7ff;
+}
+
+body.dark .site-header{background:linear-gradient(90deg,#001029,#04203a)}
+body.dark .modal-content{background:#072234;color:var(--text)}

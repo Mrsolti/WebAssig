@@ -1,0 +1,77 @@
+<!--
+  Register — APU InnovateX 2026
+  Team: Ishan Pahari, Sabin Adhikari, Samyog Tulachan
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Register — APU InnovateX 2026</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dynamic-theme.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand"><img src="../assets/logo.svg" class="logo" alt="logo"> <span class="brand-text">APU InnovateX</span></a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="register.html" class="nav-link active">Register</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="btn small">Toggle Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Participant Registration</h1>
+    <form id="registerForm" class="form">
+      <label for="name">Full Name</label>
+      <input id="name" name="name" type="text" required>
+      <small class="error" data-for="name"></small>
+
+      <label for="email">Student Email</label>
+      <input id="email" name="email" type="email" placeholder="name@student.apu.edu.my" required>
+      <small class="error" data-for="email"></small>
+
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel" required>
+      <small class="error" data-for="phone"></small>
+
+      <label for="track">Event Track</label>
+      <select id="track" name="track" required>
+        <option value="">Choose a track</option>
+        <option value="coding">Coding</option>
+        <option value="ai">AI</option>
+        <option value="workshop">Workshop</option>
+        <option value="expo">Expo</option>
+      </select>
+      <small class="error" data-for="track"></small>
+
+      <div class="form-actions">
+        <button type="submit" class="btn primary">Submit Registration</button>
+        <button type="reset" class="btn outline">Reset</button>
+      </div>
+    </form>
+
+    <div id="regSuccess" class="modal hidden">
+      <div class="modal-content">
+        <h3>Registration Saved</h3>
+        <p>Thank you for registering. Your participation status has been saved locally.</p>
+        <button class="btn" id="closeSuccess">Close</button>
+      </div>
+    </div>
+
+    <a href="../index.html" class="link">← Back to Home</a>
+  </main>
+
+  <script src="../js/form-validation.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

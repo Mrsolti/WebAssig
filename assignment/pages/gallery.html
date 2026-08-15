@@ -1,0 +1,51 @@
+<!--
+  Gallery — APU InnovateX 2026
+  Team: Ishan Pahari, Sabin Adhikari, Samyog Tulachan
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gallery — APU InnovateX 2026</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dynamic-theme.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand"><img src="../assets/logo.svg" class="logo" alt="logo"> <span class="brand-text">APU InnovateX</span></a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="btn small">Toggle Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Photo Gallery</h1>
+    <div class="grid gallery-grid">
+      <img src="../assets/gallery-1.svg" alt="Gallery 1" class="gallery-item" data-full="../assets/gallery-1.svg">
+      <img src="../assets/gallery-2.svg" alt="Gallery 2" class="gallery-item" data-full="../assets/gallery-2.svg">
+      <img src="../assets/gallery-3.svg" alt="Gallery 3" class="gallery-item" data-full="../assets/gallery-3.svg">
+      <img src="../assets/gallery-4.svg" alt="Gallery 4" class="gallery-item" data-full="../assets/gallery-4.svg">
+    </div>
+
+    <div id="lightbox" class="modal hidden">
+      <div class="modal-content">
+        <button id="lbClose" class="btn small">Close</button>
+        <img id="lbImage" src="" alt="Expanded image">
+      </div>
+    </div>
+
+    <a href="../index.html" class="link">← Back to Home</a>
+  </main>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

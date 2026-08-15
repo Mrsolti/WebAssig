@@ -1,0 +1,77 @@
+<!--
+  Schedule — APU InnovateX 2026
+  Team: Ishan Pahari, Sabin Adhikari, Samyog Tulachan
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Schedule — APU InnovateX 2026</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dynamic-theme.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand"><img src="../assets/logo.svg" class="logo" alt="logo"> <span class="brand-text">APU InnovateX</span></a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="schedule.html" class="nav-link active">Schedule</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="btn small">Toggle Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Event Schedule</h1>
+    <p>Filter the program by track.</p>
+
+    <div class="filters">
+      <button class="btn filter" data-filter="all">All</button>
+      <button class="btn filter" data-filter="coding">Coding</button>
+      <button class="btn filter" data-filter="ai">AI</button>
+      <button class="btn filter" data-filter="workshop">Workshop</button>
+      <button class="btn filter" data-filter="expo">Expo</button>
+    </div>
+
+    <div id="scheduleList" class="schedule-list">
+      <article class="schedule-item" data-track="coding">
+        <time>09:00</time>
+        <h3>Hackathon Kickoff</h3>
+        <p>Team formation and problem statements.</p>
+      </article>
+      <article class="schedule-item" data-track="workshop">
+        <time>10:30</time>
+        <h3>Intro to Prompt Engineering</h3>
+        <p>Hands-on session on prompt design for LLMs.</p>
+      </article>
+      <article class="schedule-item" data-track="ai">
+        <time>13:00</time>
+        <h3>AI Ethics Panel</h3>
+        <p>Discussion with faculty and industry guests.</p>
+      </article>
+      <article class="schedule-item" data-track="coding">
+        <time>15:00</time>
+        <h3>Code Sprint Checkpoint</h3>
+        <p>Teams submit progress and get mentor feedback.</p>
+      </article>
+      <article class="schedule-item" data-track="expo">
+        <time>18:00</time>
+        <h3>Tech Expo Opens</h3>
+        <p>Student booths and project demonstrations.</p>
+      </article>
+    </div>
+
+    <a href="../index.html" class="link">← Back to Home</a>
+  </main>
+
+  <script src="../js/schedule.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

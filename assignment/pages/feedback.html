@@ -1,0 +1,60 @@
+<!--
+  Feedback — APU InnovateX 2026
+  Team: Ishan Pahari, Sabin Adhikari, Samyog Tulachan
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Feedback — APU InnovateX 2026</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dynamic-theme.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand"><img src="../assets/logo.svg" class="logo" alt="logo"> <span class="brand-text">APU InnovateX</span></a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="feedback.html" class="nav-link active">Feedback</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="btn small">Toggle Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Post-Event Survey</h1>
+    <form id="feedbackForm" class="form">
+      <label for="f-name">Name (optional)</label>
+      <input id="f-name" name="fname">
+
+      <label for="rating">Overall rating</label>
+      <select id="rating" name="rating" required>
+        <option value="">Select</option>
+        <option>5 - Excellent</option>
+        <option>4 - Good</option>
+        <option>3 - Average</option>
+        <option>2 - Poor</option>
+        <option>1 - Very Poor</option>
+      </select>
+
+      <label for="comments">Comments</label>
+      <textarea id="comments" rows="4"></textarea>
+
+      <div class="form-actions">
+        <button class="btn primary" type="submit">Submit Feedback</button>
+      </div>
+    </form>
+
+    <a href="../index.html" class="link">← Back to Home</a>
+  </main>
+
+  <script src="../js/form-validation.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

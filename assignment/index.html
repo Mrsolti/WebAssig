@@ -1,0 +1,108 @@
+<!--
+  APU InnovateX Student Hackathon & Tech Expo 2026
+  Team: Ishan Pahari, Sabin Adhikari, Samyog Tulachan
+  Module: CT053-3-1 Fundamentals of Web Design and Development
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>APU InnovateX 2026 — Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dynamic-theme.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="APU InnovateX Logo" class="logo">
+        <span class="brand-text">APU InnovateX 2026</span>
+      </a>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav id="siteNav" class="site-nav">
+        <ul>
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="pages/about.html" class="nav-link">About</a></li>
+          <li><a href="pages/schedule.html" class="nav-link">Schedule</a></li>
+          <li><a href="pages/activities.html" class="nav-link">Activities</a></li>
+          <li><a href="pages/register.html" class="nav-link">Register</a></li>
+          <li><a href="pages/gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="btn small">Toggle Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>APU InnovateX 2026</h1>
+          <p>Join the campus-wide student hackathon & tech expo showcasing innovation, AI projects, workshops, and competitions.</p>
+          <div class="hero-ctas">
+            <a href="pages/register.html" class="btn primary">Register Now</a>
+            <a href="pages/schedule.html" class="btn outline">View Schedule</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/hero-placeholder.svg" alt="Students collaborating"/>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights container">
+      <h2>Highlights</h2>
+      <div class="grid cols-3">
+        <article class="card">
+          <h3>Hackathon</h3>
+          <p>48-hour team challenge — build, pitch, and win mentorship and prizes.</p>
+          <a href="pages/activities.html" class="link">Learn more →</a>
+        </article>
+        <article class="card">
+          <h3>Workshops</h3>
+          <p>Hands-on sessions on AI, Cloud, UX Design and more.</p>
+          <a href="pages/activities.html" class="link">See workshops →</a>
+        </article>
+        <article class="card">
+          <h3>Tech Expo</h3>
+          <p>Student showcases, posters, and demo booths at APU campus.</p>
+          <a href="pages/gallery.html" class="link">View gallery →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="quick-links container">
+      <h2>Quick Links</h2>
+      <div class="grid cols-4">
+        <a class="card small" href="pages/register.html">Register</a>
+        <a class="card small" href="pages/schedule.html">Schedule</a>
+        <a class="card small" href="pages/resources.html">Guidelines</a>
+        <a class="card small" href="pages/news.html">Announcements</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>APU InnovateX 2026</strong>
+        <p>Asia Pacific University — Student Hackathon & Tech Expo</p>
+        <div class="made-by-student handwritten">Student Project — CT053 • Made by Ishan, Sabin & Samyog</div>
+      </div>
+      <nav class="footer-nav">
+        <a href="pages/faq.html">FAQ</a>
+        <a href="pages/contact.html">Contact</a>
+        <a href="pages/feedback.html">Feedback</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/schedule.js"></script>
+  <script src="js/form-validation.js"></script>
+</body>
+</html>

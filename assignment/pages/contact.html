@@ -1,0 +1,71 @@
+<!--
+  Contact — APU InnovateX 2026
+  Team: Ishan Pahari, Sabin Adhikari, Samyog Tulachan
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — APU InnovateX 2026</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dynamic-theme.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand"><img src="../assets/logo.svg" class="logo" alt="logo"> <span class="brand-text">APU InnovateX</span></a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="btn small">Toggle Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Contact & Venue</h1>
+
+    <section class="card">
+      <h2>Get in touch</h2>
+      <form id="contactForm" class="form">
+        <label for="cname">Name</label>
+        <input id="cname" name="cname" required>
+        <small class="error" data-for="cname"></small>
+
+        <label for="cemail">Email</label>
+        <input id="cemail" name="cemail" type="email" required>
+        <small class="error" data-for="cemail"></small>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <small class="error" data-for="message"></small>
+
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Send Message</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Venue Map</h2>
+      <div class="map-placeholder">
+        <!-- interactive venue map block (static placeholder) -->
+        <svg viewBox="0 0 600 300" class="map-svg" aria-hidden="true">
+          <rect width="100%" height="100%" fill="#0b2340"></rect>
+          <text x="50%" y="50%" fill="#8fd3ff" dominant-baseline="middle" text-anchor="middle">APU Campus Map Placeholder</text>
+        </svg>
+      </div>
+    </section>
+
+    <a href="../index.html" class="link">← Back to Home</a>
+  </main>
+
+  <script src="../js/form-validation.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

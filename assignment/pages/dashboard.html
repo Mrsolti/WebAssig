@@ -1,0 +1,67 @@
+<!--
+  Dashboard (Mock) — APU InnovateX 2026
+  Team: Ishan Pahari, Sabin Adhikari, Samyog Tulachan
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard — APU InnovateX 2026</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dynamic-theme.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand"><img src="../assets/logo.svg" class="logo" alt="logo"> <span class="brand-text">APU InnovateX</span></a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="btn small">Toggle Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Participant Dashboard</h1>
+    <section class="card profile">
+      <img src="../assets/avatar.svg" alt="Avatar" class="avatar">
+      <h2 id="userName">Guest Participant</h2>
+      <p id="userTrack">Not registered</p>
+      <div class="dashboard-stats">
+        <div class="stat">
+          <strong id="stat-events">0</strong>
+          <span>Events Joined</span>
+        </div>
+        <div class="stat">
+          <strong id="stat-badges">0</strong>
+          <span>Badges</span>
+        </div>
+      </div>
+    </section>
+
+    <a href="../pages/register.html" class="btn primary">Register</a>
+    <a href="../index.html" class="link">← Back to Home</a>
+  </main>
+
+  <script src="../js/main.js"></script>
+  <script>
+    // Populate dashboard from localStorage if available
+    document.addEventListener('DOMContentLoaded',()=>{
+      try{
+        const reg = JSON.parse(localStorage.getItem('apu-registration'));
+        if(reg){
+          document.getElementById('userName').textContent = reg.name||'Participant';
+          document.getElementById('userTrack').textContent = reg.track||'Registered';
+          document.getElementById('stat-events').textContent = 1;
+        }
+      }catch(e){/* ignore */}
+    });
+  </script>
+</body>
+</html>
